@@ -18,6 +18,16 @@ Knytt XH y una banda sonora ambiental preciosa.
 > repo (ver [`.gitignore`](.gitignore) y
 > [`docs/LICENCIAS-Y-BYOF.md`](docs/LICENCIAS-Y-BYOF.md)).
 
+![Knytt Classic](screenshots/cover.png)
+
+| | | |
+|---|---|---|
+| ![Captura oficial de Knytt Classic](screenshots/screenshot-1.png) | ![Captura oficial de Knytt Classic](screenshots/screenshot-2.png) | ![Captura oficial de Knytt Classic](screenshots/screenshot-3.png) |
+
+*Capturas oficiales de la ficha de GOG (© Bit Kid / Nifflas), a
+título ilustrativo; en consola se ve panorámico con letterbox en
+640×480.*
+
 ## 📦 Estado
 
 - **Versión del port: v1.7** (`knytt-classic-v1.7.zip`, ~3,5 MB,
@@ -26,8 +36,8 @@ Knytt XH y una banda sonora ambiental preciosa.
   botones cara al revés y movimiento un poco a saltos.
 - La **v1.7** intercambia A↔B y X↔Y en el mapping SDL (layout
   Nintendo de la consola) y activa `FNA3D_ENABLE_LATESWAPTEAR=1`
-  contra los saltos. **Pendiente de confirmación en consola** de
-  botones y fluidez.
+  contra los saltos. **Probada en consola y funciona**
+  (confirmado por Smok el 2026-12-20).
 - Publicado en el canal [@smok008](https://t.me/smok008) (posts
   395–397); el zip lo sube Smok a la release de este repo.
 

@@ -6,8 +6,8 @@
   El zip lo sube Smok a la release; este repo lleva la documentación.
 - **Probado en hardware:** la v1.6 arrancó en RG40XX H real (Knulli):
   música bien, botones cara al revés, movimiento un poco a saltos.
-- **Pendiente de confirmación:** botones ya en orden Nintendo y
-  efecto del late-swap-tear sobre los saltos en la v1.7.
+- **v1.7 probada y funciona:** confirmado por Smok en consola el
+  2026-12-20.
 - **Riesgos conocidos:** callback de Steam que nunca llega (el stub
   finge éxito), SteamInput con 0 controladores, persona/idioma de
   Steam leídos para algo visible. Detalle en
