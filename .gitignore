@@ -1,0 +1,15 @@
+# BYOF: nunca datos del juego en git
+gamedata/
+**/gamedata/
+*.exe
+*.dll
+knytt_classic_*.sh
+depot_*/
+steamapps/
+# Guardados y configuración locales
+savedata/
+conf/
+log.txt
+*.log
+# Paquetes: los zip van en Releases, no en el repo
+*.zip
