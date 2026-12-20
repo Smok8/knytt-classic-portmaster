@@ -15,8 +15,8 @@ con modos extra como UltraTough y Knytt XH.
 La v1.6 ya arrancó en RG40XX H real (Knulli, música bien); la v1.7
 corrige los botones cara al layout Nintendo de la consola (A
 confirma/salta, B vuelve) y activa late-swap-tear contra los saltos
-de movimiento. Pendiente de confirmación final en consola de botones
-y fluidez.
+de movimiento. **Probada en consola y funciona** (confirmado por
+Smok el 2026-12-20).
 
 ### ⚠️ El juego no va incluido (BYOF)
 
